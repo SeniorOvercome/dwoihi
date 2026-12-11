@@ -1,0 +1,11 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.git
+.env*
+data
+node_modules
+backups
+logs
+*.sqlite*
+*.db
+*.pem
+*.key
